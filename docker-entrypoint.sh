@@ -24,7 +24,7 @@ php artisan storage:link --force || true
 php artisan migrate --force
 
 if [ "${RUN_SEEDER:-false}" = "true" ]; then
-    php artisan db:seed --force
+    php artisan db:seed --class=AdminSeeder --force
 fi
 
 # Cache configuration, routes, and views using runtime environment variables
